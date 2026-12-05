@@ -127,3 +127,6 @@ img { max-width: 100%; display: block; }
 *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 .reveal { opacity: 1; transform: none; }
 }
+/* Mobile fixes */
+.clock { font-size: 46px; white-space: nowrap; }
+.hero-visual { overflow: hidden; }
