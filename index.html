@@ -3,14 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Doko Apps</title>
+<title>Doko Apps - Simple apps and games</title>
+<meta name="description" content="Doko Apps builds simple, useful Android apps and fun games. Try the SkyWake alarm demo.">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body style="font-family:sans-serif;max-width:720px;margin:40px auto;padding:0 16px;">
-<h1>Doko Apps</h1>
-<p>Simple, useful Android apps.</p>
-<h2>SkyWake</h2>
-<p>An alarm that only stops after you finish a small mission: photograph the sky, find a bright light, solve a math problem, or shake your phone.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<body>
+<div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="topbar">
+<a class="brand" href="#top" aria-label="Doko Apps home"><span class="logo">D</span><span>Doko<b>Apps</b></span></a>
+<nav class="menu" id="menu">
+<a href="#apps">Apps</a>
+<a href="#demo">Demo</a>
+<a href="#games">Games</a>
+<a href="#about">About</a>
+<a href="privacy.html">Privacy</a>
+</nav>
+<button class="menu-toggle" aria-label="Open menu" aria-controls="menu" aria-expanded="false">&#9776;</button>
+</header>
+<section class="hero" id="top">
+<div class="hero-text reveal">
+<p class="eyebrow">New from Doko Apps</p>
+<h1>Wake up <span class="grad">for real.</span></h1>
+<p class="lede">SkyWake is an alarm that only stops after you finish a small mission: find the sky, find the light, solve a sum, or shake your phone.</p>
+<div class="cta-row"><a class="btn primary" href="#demo">Try the demo</a><a class="btn ghost" href="#apps">See the app</a></div>
+<p class="fine">Android first. Free to download when it is on Google Play.</p>
+</div>
+<div class="hero-visual reveal" aria-hidden="true">
+<div class="phone"><div class="phone-screen">
+<p class="clock" id="clock">07:00</p>
+<p class="ring-label">Wake up</p>
+<div class="ring-dot"></div>
+<p class="mission-tag">Mission: solve 3 sums</p>
+</div></div>
+<span class="float f1">&#9729;</span>
+<span class="float f2">&#9728;</span>
+<span class="float f3">&#127769;</span>
+</div>
+</section>
+<section class="ticker" aria-label="Highlights">
+<div class="ticker-track">
+<span>Sky mission</span><span>Light mission</span><span>Math mission</span><span>Shake mission</span><span>Nepali · Hindi · English</span>
+<span>Sky mission</span><span>Light mission</span><span>Math mission</span><span>Shake mission</span><span>Nepali · Hindi · English</span>
+</div>
+</section>
+<section class="section" id="apps">
+<div class="section-head reveal"><h2>Our apps</h2><p>Small tools that do one job well.</p></div>
+<article class="app-feature reveal">
+<div class="app-shot"><img src="assets/skywake-screens.png" alt="SkyWake app screens: alarm list, mission picker and the sky mission" loading="lazy"></div>
+<div class="app-info">
+<span class="badge live">Android</span>
+<h3>SkyWake Alarm</h3>
+<p>Your alarm rings until you prove you are up. Pick a mission for each alarm:</p>
+<ul class="checks">
+<li>Sky: point the camera at the sky</li>
+<li>Light: cover or light the screen to a set level</li>
+<li>Math: solve sums on a keypad</li>
+<li>Shake: shake the phone a set number of times</li>
+</ul>
+<p class="small">Works in English, Nepali and Hindi. Everything stays on your phone.</p>
+<div class="cta-row"><a class="btn primary" href="#demo">Try a mission</a><a class="btn ghost" href="privacy.html">Privacy policy</a></div>
+</div>
+</article>
+<div class="app-grid" id="app-grid"></div>
+</section>
+<section class="section demo" id="demo">
+<div class="section-head reveal"><h2>Mission demo</h2><p>Try the two missions that work right here in your browser.</p></div>
+<div class="demo-grid">
+<div class="card demo-card reveal" id="math-card">
+<h3>Math mission</h3>
+<p class="small">Solve 3 sums to stop the alarm.</p>
+<p class="sum" id="sum">? + ? = ?</p>
+<form id="math-form" class="row" autocomplete="off">
+<input id="answer" type="number" inputmode="numeric" placeholder="Answer" aria-label="Your answer" required>
+<button class="btn primary" type="submit">Check</button>
+</form>
+<div class="progress"><span id="math-bar"></span></div>
+<p class="status" id="math-status" role="status"></p>
+</div>
+<div class="card demo-card reveal" id="shake-card">
+<h3>Shake mission</h3>
+<p class="small">Shake your phone 20 times. On a computer, tap the button fast.</p>
+<div class="shake-box" id="shake-box"><span id="shake-count">0</span></div>
+<button class="btn primary wide" id="shake-btn" type="button">Shake / tap</button>
+<div class="progress"><span id="shake-bar"></span></div>
+<p class="status" id="shake-status" role="status"></p>
+</div>
+</div>
+</section>
+<section class="section" id="games">
+<div class="section-head reveal"><h2>Games</h2><p>Quick, fun games for short breaks. Coming soon.</p></div>
+<div class="chips" id="chips" role="group" aria-label="Filter games"></div>
+<div class="search-row reveal"><input id="search" type="search" placeholder="Search apps and games" aria-label="Search apps and games"></div>
+<div class="game-grid" id="game-grid"></div>
+<p class="empty" id="empty" hidden>Nothing matches that search.</p>
+</section>
+<section class="stats reveal" aria-label="Numbers">
+<div><strong data-count="50">0</strong><span>app ideas planned</span></div>
+<div><strong data-count="3">0</strong><span>languages in SkyWake</span></div>
+<div><strong data-count="4">0</strong><span>mission types</span></div>
+</section>
+<section class="about reveal" id="about">
+<h2>About Doko Apps</h2>
+<p>We make simple apps and games that respect your time and your data. Most of our work starts on Android and moves to other platforms when it is ready.</p>
+<p class="small">Contact: add your email here before publishing, for example hello@yourdomain.com.</p>
+</section>
+<footer class="footer">
+<p>&copy; <span id="year">2026</span> Doko Apps</p>
+<nav><a href="privacy.html">Privacy policy</a><a href="#apps">Apps</a><a href="#games">Games</a></nav>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
-<!-- Site updated 2026-12-06 -->
