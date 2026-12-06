@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyWake Alarm - Doko Apps</title>
+<meta name="description" content="SkyWake is an Android alarm that only stops after you finish a mission: sky photo, light level, math, or shake. Learn how it works, what permissions it uses, and when it arrives on Google Play.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html" aria-label="Doko Apps home"><span class="logo">D</span><span>Doko<b>Apps</b></span></a>
+<nav class="menu" id="menu">
+<a href="index.html#apps">Apps</a>
+<a href="index.html#demo">Demo</a>
+<a href="index.html#games">Games</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main class="page">
+<p class="eyebrow">Android app · Version 0.1.0</p>
+<h1>SkyWake Alarm</h1>
+<p class="lede">An alarm that refuses to be snoozed into the next hour. SkyWake keeps ringing until you finish the mission you chose for that alarm.</p>
+<p class="cta-row"><a class="btn primary" href="index.html#demo">Try the demo</a><a class="btn ghost" href="privacy.html">Privacy policy</a></p>
+<p class="small">Google Play release: coming soon. Until then, the demo on the home page shows how the missions feel.</p>
+<figure class="shot"><img src="assets/skywake-screens.png" alt="SkyWake screens: alarm list, mission picker and the sky mission" loading="lazy"><figcaption class="small">Alarm list, mission choice and the sky mission.</figcaption></figure>
+<section class="block">
+<h2>How it works</h2>
+<ol class="steps">
+<li>Create an alarm with a time, days, and a label.</li>
+<li>Choose one mission for that alarm.</li>
+<li>When the alarm rings, it keeps ringing until you finish the mission on screen.</li>
+<li>Only then does the alarm stop. If you ignore it for too long, it leaves a "missed alarm" notification.</li>
+</ol>
+</section>
+<section class="block">
+<h2>The four missions</h2>
+<div class="cards">
+<div class="card"><h3>Sky</h3><p>Point the camera at the sky. The app uses your phone camera and on-device image labels to recognise sky, clouds, sunset, or moon. If it cannot tell after a while, you get a math mission instead.</p></div>
+<div class="card"><h3>Light</h3><p>Bring the screen to a set light level by lighting the room or covering the light sensor. The target is shown on screen and must be held for a moment.</p></div>
+<div class="card"><h3>Math</h3><p>Solve three or four sums on a keypad. Good for when you are half asleep, and it is quick to finish once you are awake.</p></div>
+<div class="card"><h3>Shake</h3><p>Shake the phone 20, 35, or 50 times, depending on the level you pick. The motion sensor counts each shake.</p></div>
+</div>
+</section>
+<section class="block">
+<h2>Features</h2>
+<ul class="checks">
+<li>Alarm sound and vibration, with volume kept up while the alarm rings.</li>
+<li>Full-screen alarm that appears over the lock screen.</li>
+<li>Test your mission from the edit screen before you rely on it.</li>
+<li>Test ring in 10 seconds from Settings, to check sound and screen behaviour.</li>
+<li>English, Nepali (नेपाली), and Hindi (हिन्दी) screens. You can switch from Settings.</li>
+<li>Alarms are scheduled with Android's exact alarm system, so they ring on time.</li>
+</ul>
+</section>
+<section class="block">
+<h2>Permissions and why we ask</h2>
+<ul class="checks">
+<li><b>Camera:</b> only for the sky mission. Photos are not saved or uploaded.</li>
+<li><b>Notifications:</b> to show the alarm and missed-alarm messages.</li>
+<li><b>Full-screen alerts:</b> so the alarm can take over the screen when it rings.</li>
+<li><b>Exact alarms:</b> so the alarm rings at the right minute.</li>
+<li><b>Run after restart:</b> so your alarms come back after the phone reboots.</li>
+</ul>
+<p class="small">You can turn any of these off in your phone settings. Some missions will stop working without the camera or motion sensors.</p>
+</section>
+<section class="block">
+<h2>Requirements</h2>
+<p>Android 8.0 (Oreo) or newer. The app is small and works offline. Please keep battery optimisation off for SkyWake so the alarm can ring on time. The app will show a link to these settings.</p>
+</section>
+<section class="block">
+<h2>Privacy</h2>
+<p>SkyWake does not send your alarms, photos, or sensor data to any server. Everything stays on your phone. Read the full <a href="privacy.html">privacy policy</a>.</p>
+</section>
+<section class="block">
+<h2>Questions</h2>
+<details class="faq"><summary>Can I snooze?</summary><p>No. The alarm only stops after you finish the mission. This is the point of the app.</p></details>
+<details class="faq"><summary>What if the sky mission does not recognise the sky?</summary><p>After a short time, the app switches to a math mission so you are never stuck.</p></details>
+<details class="faq"><summary>Does it work when the phone is locked?</summary><p>Yes. The alarm screen shows over the lock screen, and the alarm rings with the sound you set.</p></details>
+<details class="faq"><summary>Is it free?</summary><p>We plan to release SkyWake free on Google Play. Any future paid options or ads will be clearly shown before you install.</p></details>
+<details class="faq"><summary>Where is my data?</summary><p>On your phone only. See the privacy policy for details.</p></details>
+</section>
+<p class="cta-row"><a class="btn primary" href="contact.html">Report a bug or ask a question</a><a class="btn ghost" href="index.html">Back to home</a></p>
+</main>
+<footer class="footer">
+<p>&copy; <span id="year">2026</span> Doko Apps</p>
+<nav><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><a href="index.html">Home</a></nav>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
